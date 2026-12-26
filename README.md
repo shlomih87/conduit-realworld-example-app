@@ -114,6 +114,14 @@ To run tests, simply run the following command:
 npm run test
 ```
 
+The API integration tests need a running PostgreSQL server and the `TEST_DB_*` variables from [`.env.example`](backend/.env.example) in `backend/.env`:
+
+```bash
+npm run test:integration
+```
+
+> :warning: These tests erase the `TEST_DB_NAME` database, creating it first if it is missing. Its name must end in `_test` and differ from `DEV_DB_NAME`.
+
 #### Production
 
 The following command will build the production version of the app:
